@@ -1,0 +1,12 @@
+# Render Blueprint — file ta thakle dashboard e 1-click e service banano jabe
+services:
+  - type: web
+    name: wh-site
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn wh:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true

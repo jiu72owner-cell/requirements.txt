@@ -1,3 +1,7 @@
-pyTelegramBotAPI
-flask
-telethon 
+# Render e install hobe — code er import onujayi
+Flask>=3.0
+requests>=2.32
+phonenumbers>=8.13
+pycountry>=23.12
+# Production server (python wh.py diye live korba na, gunicorn diye korba)
+gunicorn>=22.0
